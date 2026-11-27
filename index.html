@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#f7f3f0">
+
+    <title>Encuesta Leggings | Tepic</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+
+    <div class="background-overlay"></div>
+
+    <main class="page-container">
+
+        <header class="page-header">
+            <span class="eyebrow">PRÓXIMAMENTE EN TEPIC</span>
+
+            <h1>Queremos conocer tu opinión</h1>
+
+            <p>
+                Ayúdanos a conocer lo que buscas en una prenda
+                que combine comodidad, estilo y bienestar.
+            </p>
+        </header>
+
+        <form id="surveyForm" class="survey-card">
+
+            <div class="progress-section">
+                <div class="progress-info">
+                    <span>Tu encuesta</span>
+                    <span id="progressText">0 de 8 preguntas</span>
+                </div>
+
+                <div class="progress-track">
+                    <div id="progressBar" class="progress-bar"></div>
+                </div>
+            </div>
+
+            <section class="question">
+                <h2>1. ¿Qué te molesta más hoy? <span>*</span></h2>
+
+                <label class="option">
+                    <input type="radio" name="q1" value="Piernas cansadas, hinchadas o con várices" required>
+                    <span>A) Piernas cansadas, hinchadas o con várices</span>
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="q1" value="Celulitis">
+                    <span>B) Celulitis</span>
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="q1" value="Que no me moldea / no me queda la ropa como quiero">
+                    <span>C) Que no me moldea / no me queda la ropa como quiero</span>
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="q1" value="La ropa me aprieta y es incómoda">
+                    <span>D) Que la ropa me aprieta y es incómoda</span>
+                </label>
+            </section>
+
+            <section class="question">
+                <h2>2. Si un legging te diera todo, ¿qué sería LO más importante para ti? <span>*</span></h2>
+
+                <label class="option">
+                    <input type="radio" name="q2" value="Que me descanse las piernas y mejore mi circulación" required>
+                    <span>A) Que me descanse las piernas y mejore mi circulación</span>
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="q2" value="Que me ayude a reducir celulitis">
+                    <span>B) Que me ayude a reducir celulitis</span>
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="q2" value="Que me reduzca medidas / me moldee">
+                    <span>C) Que me reduzca medidas / me moldee</span>
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="q2" value="Que sea súper cómodo todo el día">
+                    <span>D) Que sea súper cómodo todo el día</span>
+                </label>
+            </section>
+
+            <section class="question">
+                <h2>3. ¿Qué talla usas normalmente? <span>*</span></h2>
+
+                <div class="option-grid">
+                    <label class="option"><input type="radio" name="q3" value="XS" required><span>XS</span></label>
+                    <label class="option"><input type="radio" name="q3" value="S / Chica"><span>S / Chica</span></label>
+                    <label class="option"><input type="radio" name="q3" value="M / Mediana"><span>M / Mediana</span></label>
+                    <label class="option"><input type="radio" name="q3" value="L / Grande"><span>L / Grande</span></label>
+                    <label class="option"><input type="radio" name="q3" value="XL"><span>XL</span></label>
+                    <label class="option"><input type="radio" name="q3" value="XXL"><span>XXL</span></label>
+                    <label class="option"><input type="radio" name="q3" value="3XL"><span>3XL</span></label>
+                    <label class="option"><input type="radio" name="q3" value="No sé / entre dos tallas"><span>No sé / entre dos tallas</span></label>
+                </div>
+            </section>
+
+            <section class="question">
+                <h2>4. ¿Cuánto pagarías por un legging así, que sí te ayude y te dure? <span>*</span></h2>
+
+                <label class="option">
+                    <input type="radio" name="q4" value="$500 a $699" required>
+                    <span>A) $500 a $699</span>
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="q4" value="$700 a $899">
+                    <span>B) $700 a $899</span>
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="q4" value="$900 a $1,100">
+                    <span>C) $900 a $1,100</span>
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="q4" value="Más de $1,100 si de verdad funciona">
+                    <span>D) Más de $1,100 si de verdad funciona</span>
+                </label>
+            </section>
+
+            <section class="question">
+                <h2>5. ¿Cómo te gustaría que te lo entreguemos en Tepic? <span>*</span></h2>
+
+                <label class="option">
+                    <input type="radio" name="q5" value="Entrega en un punto en Tepic" required>
+                    <span>A) Entrega en un punto en Tepic</span>
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="q5" value="Por Mandadito, yo cubro el envío">
+                    <span>B) Por Mandadito, yo cubro el envío</span>
+                </label>
+            </section>
+
+            <section class="question">
+                <h2>6. ¿Qué color comprarías primero? <span>*</span></h2>
+
+                <label class="option">
+                    <input type="radio" name="q6" value="Negro" required>
+                    <span>A) Negro</span>
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="q6" value="Café / nude">
+                    <span>B) Café / nude</span>
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="q6" value="Gris">
+                    <span>C) Gris</span>
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="q6" value="Azul marino">
+                    <span>D) Azul marino</span>
+                </label>
+            </section>
+
+            <section class="question">
+                <h2>7. ¿Cómo te gustaría usar tu legging? <span>*</span></h2>
+
+                <label class="option">
+                    <input type="radio" name="q7" value="Debajo de mi pantalón o vestido largo, como una media cómoda" required>
+                    <span>A) Debajo de mi pantalón o vestido largo, como una media cómoda</span>
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="q7" value="Para hacer ejercicio">
+                    <span>B) Para hacer ejercicio</span>
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="q7" value="Para dormir / descansar en casa">
+                    <span>C) Para dormir / descansar en casa</span>
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="q7" value="Todo el día, las 24 horas, sin quitármelo">
+                    <span>D) Todo el día, las 24 horas, sin quitármelo</span>
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="q7" value="Como prenda principal, para salir así en leggings">
+                    <span>E) Como prenda principal, para salir así en leggings</span>
+                </label>
+            </section>
+
+            <section class="question">
+                <h2>8. ¿Qué es lo que menos te gusta de las medias de compresión tradicionales? <span>*</span></h2>
+
+                <label class="option">
+                    <input type="radio" name="q8" value="Me aprietan mucho / siento que me ahogan" required>
+                    <span>A) Me aprietan mucho / siento que me ahogan</span>
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="q8" value="No las aguanto más de 4-6 horas, me las tengo que quitar">
+                    <span>B) No las aguanto más de 4-6 horas, me las tengo que quitar</span>
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="q8" value="Son incómodas / calientes / se enrollan">
+                    <span>C) Son incómodas / calientes / se enrollan</span>
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="q8" value="No me gustan cómo se ven">
+                    <span>D) No me gustan cómo se ven</span>
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="q8" value="Nunca he usado medias de compresión">
+                    <span>E) Nunca he usado medias de compresión</span>
+                </label>
+            </section>
+
+            <section class="question contact-question">
+                <h2>9. ¿Te gustaría que te avisemos cuando salgan a la venta en Tepic?</h2>
+
+                <p class="contact-description">
+                    Déjanos tu WhatsApp o Instagram.
+                    <span>Opcional</span>
+                </p>
+
+                <input
+                    type="text"
+                    id="contact"
+                    name="contact"
+                    placeholder="Tu WhatsApp o Instagram"
+                    maxlength="100"
+                    autocomplete="off"
+                >
+            </section>
+
+            <div class="form-footer">
+                <p id="formMessage" class="form-message" role="status"></p>
+
+                <button type="submit" id="submitButton">
+                    Enviar mis respuestas
+                    <span>→</span>
+                </button>
+
+                <p class="privacy-note">
+                    Tus respuestas nos ayudarán a preparar el lanzamiento en Tepic.
+                </p>
+            </div>
+
+        </form>
+
+        <footer class="page-footer">
+            <span>Una nueva forma de sentirte cómoda.</span>
+        </footer>
+
+    </main>
+
+</body>
+</html>
